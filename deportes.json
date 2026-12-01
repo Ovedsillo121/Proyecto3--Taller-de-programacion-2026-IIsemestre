@@ -1,0 +1,76 @@
+{
+    "tipo": "pregunta",
+    "pregunta": "¿Se practica principalmente con una pelota?",
+    "hijo_si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Se juega con los pies?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se juega en equipos de once personas?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Fútbol"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Fútbol sala"
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se utiliza una canasta?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Baloncesto"
+            },
+            "hijo_no": {
+                "tipo": "pregunta",
+                "pregunta": "¿Se utiliza una red?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Voleibol"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Balonmano"
+                }
+            }
+        }
+    },
+    "hijo_no": {
+        "tipo": "pregunta",
+        "pregunta": "¿Se practica en el agua?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se compite nadando?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Natación"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Waterpolo"
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se utilizan bicicletas?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Ciclismo"
+            },
+            "hijo_no": {
+                "tipo": "pregunta",
+                "pregunta": "¿Se utilizan raquetas?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Tenis"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Atletismo"
+                }
+            }
+        }
+    }
+}

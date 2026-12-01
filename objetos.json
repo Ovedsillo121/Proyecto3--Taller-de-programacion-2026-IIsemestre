@@ -1,0 +1,76 @@
+{
+    "tipo": "pregunta",
+    "pregunta": "¿Es un dispositivo electrónico?",
+    "hijo_si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Tiene una pantalla?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se puede llevar en el bolsillo?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Teléfono celular"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Televisor"
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se utiliza para escuchar música?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Reproductor de música"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Router"
+            }
+        }
+    },
+    "hijo_no": {
+        "tipo": "pregunta",
+        "pregunta": "¿Se utiliza principalmente en la cocina?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Sirve para cocinar alimentos?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Olla"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Tabla de cortar"
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se utiliza para escribir o dibujar?",
+            "hijo_si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Se utiliza para escribir?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Lápiz"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Cuaderno"
+                }
+            },
+            "hijo_no": {
+                "tipo": "pregunta",
+                "pregunta": "¿Sirve para medir el tiempo?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Reloj"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Mochila"
+                }
+            }
+        }
+    }
+}

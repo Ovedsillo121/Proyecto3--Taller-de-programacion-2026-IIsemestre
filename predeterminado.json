@@ -1,0 +1,20 @@
+{
+    "tipo": "pregunta",
+    "pregunta": "¿Es un animal?",
+    "hijo_si": {
+        "tipo": "pregunta",
+        "pregunta": "Maulla?",
+        "hijo_si": {
+            "tipo": "respuesta",
+            "respuesta": "Gato"
+        },
+        "hijo_no": {
+            "tipo": "respuesta",
+            "respuesta": "Perro"
+        }
+    },
+    "hijo_no": {
+        "tipo": "respuesta",
+        "respuesta": "Computadora"
+    }
+}

@@ -1,0 +1,84 @@
+{
+    "tipo": "pregunta",
+    "pregunta": "¿Es un mamífero?",
+    "hijo_si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Es un animal doméstico?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Es conocido por ladrar?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Perro"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Gato"
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Es un animal muy grande?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Elefante"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Mono"
+            }
+        }
+    },
+    "hijo_no": {
+        "tipo": "pregunta",
+        "pregunta": "¿Puede volar?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Tiene plumas?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Águila"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Murciélago"
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Vive principalmente en el agua?",
+            "hijo_si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Tiene ocho brazos?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Pulpo"
+                },
+                "hijo_no": {
+                    "tipo": "pregunta",
+                    "pregunta": "Es pacifico con los humanos?",
+                    "hijo_si": {
+                        "tipo": "respuesta",
+                        "respuesta": "Delfín"
+                    },
+                    "hijo_no": {
+                        "tipo": "respuesta",
+                        "respuesta": "Tiburon"
+                    }
+                }
+            },
+            "hijo_no": {
+                "tipo": "pregunta",
+                "pregunta": "¿Tiene caparazón?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Tortuga"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Serpiente"
+                }
+            }
+        }
+    }
+}

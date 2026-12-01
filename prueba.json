@@ -1,0 +1,84 @@
+{
+    "tipo": "pregunta",
+    "pregunta": "¿Es un animal?",
+    "hijo_si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Maúlla?",
+        "hijo_si": {
+            "tipo": "respuesta",
+            "respuesta": "Gato"
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Vive principalmente en el agua?",
+            "hijo_si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Tiene escamas?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Pez"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Delfín"
+                }
+            },
+            "hijo_no": {
+                "tipo": "pregunta",
+                "pregunta": "¿Es conocido por ladrar?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Perro"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Caballo"
+                }
+            }
+        }
+    },
+    "hijo_no": {
+        "tipo": "pregunta",
+        "pregunta": "¿Tiene cuatro ruedas?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Es grande y pesado?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Camión"
+            },
+            "hijo_no": {
+                "tipo": "pregunta",
+                "pregunta": "¿Se utiliza principalmente para transportar personas?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Automóvil"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Tractor"
+                }
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Es un dispositivo electrónico?",
+            "hijo_si": {
+                "tipo": "pregunta",
+                "pregunta": "¿Tiene teclado?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Computadora"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Televisor"
+                }
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Libro"
+            }
+        }
+    }
+}

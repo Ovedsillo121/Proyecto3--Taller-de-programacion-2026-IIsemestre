@@ -1,0 +1,68 @@
+{
+    "tipo": "pregunta",
+    "pregunta": "¿Es una comida dulce?",
+    "hijo_si": {
+        "tipo": "pregunta",
+        "pregunta": "¿Se suele comer como postre?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Contiene chocolate?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Brownie"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Flan"
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se come normalmente en el desayuno?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Panqueques"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Galletas"
+            }
+        }
+    },
+    "hijo_no": {
+        "tipo": "pregunta",
+        "pregunta": "¿Es una comida caliente?",
+        "hijo_si": {
+            "tipo": "pregunta",
+            "pregunta": "¿Contiene arroz?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Arroz con pollo"
+            },
+            "hijo_no": {
+                "tipo": "respuesta",
+                "respuesta": "Sopa de verduras"
+            }
+        },
+        "hijo_no": {
+            "tipo": "pregunta",
+            "pregunta": "¿Se prepara principalmente con vegetales?",
+            "hijo_si": {
+                "tipo": "respuesta",
+                "respuesta": "Ensalada"
+            },
+            "hijo_no": {
+                "tipo": "pregunta",
+                "pregunta": "¿Contiene carne?",
+                "hijo_si": {
+                    "tipo": "respuesta",
+                    "respuesta": "Hamburguesa"
+                },
+                "hijo_no": {
+                    "tipo": "respuesta",
+                    "respuesta": "Sándwich de queso"
+                }
+            }
+        }
+    }
+}
